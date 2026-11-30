@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising](http://arxiv.org/abs/2611.37317v1)**  
-  *Published on Nov 27, 2026 | Authors: Jasmeet Singh Bindra, Siddharth Panwar*  
+- **[MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](http://arxiv.org/abs/2611.37957v1)**  
+  *Published on Nov 27, 2026 | Authors: Sohee Yang, Selcuk Gun, Nora Kassner et al.*  
 
-- **[MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces](http://arxiv.org/abs/2611.37309v1)**  
-  *Published on Nov 27, 2026 | Authors: Jan Frick, Dennis Fast, Conor Fallon et al.*  
+- **[Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](http://arxiv.org/abs/2611.37955v1)**  
+  *Published on Nov 27, 2026 | Authors: Anqi Li, Yijia Weng, Yang You et al.*  
 
-- **[Unmix Drift: Component-Wise Drift Representation for Online Time Series Forecasting under Delayed Feedback](http://arxiv.org/abs/2611.37305v1)**  
-  *Published on Nov 27, 2026 | Authors: Jierui Li, Zhuodong Liu, Weidong Tang et al.*  
+- **[Local Matters: Calibration Requirements in Online Conformal Forecasting](http://arxiv.org/abs/2611.37953v1)**  
+  *Published on Nov 27, 2026 | Authors: Manush Sanchela, Pritam Anand*  
 
-- **[EEG-Based Biometric verification in Epilepsy: A Baseline Evaluation Across Multiple Stimulus Conditions](http://arxiv.org/abs/2611.37304v1)**  
-  *Published on Nov 27, 2026 | Authors: Krishna Patel, Narayan Vetrekar, Marissa L. de Ataide et al.*  
+- **[Native Position Reindexing for Sparse Attention](http://arxiv.org/abs/2611.37952v1)**  
+  *Published on Nov 27, 2026 | Authors: Lei Zhu, Zexuan Qiu, Zhiwei Li et al.*  
 
-- **[TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models](http://arxiv.org/abs/2611.37302v1)**  
-  *Published on Nov 27, 2026 | Authors: Haotian Gu, Hao Liu, Jiaying Ma et al.*
+- **[CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](http://arxiv.org/abs/2611.37948v1)**  
+  *Published on Nov 27, 2026 | Authors: Yaobo Liang, Lin Luo, Chengtang Yao et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (6793 likes)  
-- **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** (Dataset) (2430 likes)  
-- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (891 likes)  
-- **[unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)** (Model) (1759 likes)  
-- **[SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)** (Model) (1529 likes)
+- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (6882 likes)  
+- **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** (Dataset) (2464 likes)  
+- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (954 likes)  
+- **[unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)** (Model) (1789 likes)  
+- **[SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)** (Model) (1549 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-11-30 05:46:07 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-11-30 18:05:47 UTC via automated CI/CD pipeline.*
