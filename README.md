@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning](http://arxiv.org/abs/2611.34942v1)**  
-  *Published on Nov 25, 2026 | Authors: Yalin E. Sagduyu, Tugba Erpek*  
+- **[Model Capacity and the Limits of Reconstruction Metrics in ECG and sEMG Denoising](http://arxiv.org/abs/2611.37317v1)**  
+  *Published on Nov 27, 2026 | Authors: Jasmeet Singh Bindra, Siddharth Panwar*  
 
-- **[Tokenisation is not in APX](http://arxiv.org/abs/2611.34938v1)**  
-  *Published on Nov 25, 2026 | Authors: Violeta Kastreva, Philip Whittington, Dennis Komm et al.*  
+- **[MERLIN-DDx: Learning Clinical Diagnostic Reasoning from Reference-Filtered Traces](http://arxiv.org/abs/2611.37309v1)**  
+  *Published on Nov 27, 2026 | Authors: Jan Frick, Dennis Fast, Conor Fallon et al.*  
 
-- **[Can image generation help visual reasoning? An empirical study](http://arxiv.org/abs/2611.34935v1)**  
-  *Published on Nov 25, 2026 | Authors: Xueyang Yu, Yifan Jing, Taiming Lu et al.*  
+- **[Unmix Drift: Component-Wise Drift Representation for Online Time Series Forecasting under Delayed Feedback](http://arxiv.org/abs/2611.37305v1)**  
+  *Published on Nov 27, 2026 | Authors: Jierui Li, Zhuodong Liu, Weidong Tang et al.*  
 
-- **[Attack Policy Selection can Mislead Monitor Evaluators](http://arxiv.org/abs/2611.34934v1)**  
-  *Published on Nov 25, 2026 | Authors: Charlie Griffin, Oliver Makins, Asa Cooper Stickland et al.*  
+- **[EEG-Based Biometric verification in Epilepsy: A Baseline Evaluation Across Multiple Stimulus Conditions](http://arxiv.org/abs/2611.37304v1)**  
+  *Published on Nov 27, 2026 | Authors: Krishna Patel, Narayan Vetrekar, Marissa L. de Ataide et al.*  
 
-- **[A gene informed benchmark for BioScoring of pathology foundation models](http://arxiv.org/abs/2611.34930v1)**  
-  *Published on Nov 25, 2026 | Authors: Paul Vilars, Vincent Quoc-Huy Trinh, Maria Vakalopoulou et al.*
+- **[TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models](http://arxiv.org/abs/2611.37302v1)**  
+  *Published on Nov 27, 2026 | Authors: Haotian Gu, Hao Liu, Jiaying Ma et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (6746 likes)  
-- **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** (Dataset) (2415 likes)  
-- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (852 likes)  
-- **[unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)** (Model) (1748 likes)  
-- **[SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)** (Model) (1516 likes)
+- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (6793 likes)  
+- **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** (Dataset) (2430 likes)  
+- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (891 likes)  
+- **[unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)** (Model) (1759 likes)  
+- **[SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)** (Model) (1529 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-11-29 22:25:21 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-11-30 05:46:07 UTC via automated CI/CD pipeline.*
