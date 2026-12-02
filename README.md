@@ -98,31 +98,18 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](http://arxiv.org/abs/2611.41910v1)**  
-  *Published on Nov 30, 2026 | Authors: Chenchen Jing, Hongli Guo, Huarong Jia et al.*  
-
-- **[RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](http://arxiv.org/abs/2611.41908v1)**  
-  *Published on Nov 30, 2026 | Authors: Xueyi Liu, Haozhe Cui, Xizhe Feng et al.*  
-
-- **[When and Why Muon Wins: A Complexity-Theoretic Separation from SGD](http://arxiv.org/abs/2611.41906v1)**  
-  *Published on Nov 30, 2026 | Authors: Hongyi Tao, Dingzhi Yu, Difan Zou et al.*  
-
-- **[EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training](http://arxiv.org/abs/2611.41901v1)**  
-  *Published on Nov 30, 2026 | Authors: Zisu Huang, Zicong Zhang, Jingwen Xu et al.*  
-
-- **[Hodge Spectral Concentration in Simplicial Complex Neural Networks](http://arxiv.org/abs/2611.41894v1)**  
-  *Published on Nov 30, 2026 | Authors: Iris Liao, Maximilian Krahn, Emre Ulusoy et al.*
+_Failed to fetch arXiv papers today. Checking back soon!_
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (7003 likes)  
-- **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** (Dataset) (2511 likes)  
-- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (1034 likes)  
-- **[SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3)** (Model) (1591 likes)  
-- **[unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF)** (Model) (1831 likes)
+- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (7188 likes)  
+- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (1014 likes)  
+- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (939 likes)  
+- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (1163 likes)  
+- **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** (Dataset) (2593 likes)
 
 ---
 
@@ -198,4 +185,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-01 09:12:12 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-02 07:29:02 UTC via automated CI/CD pipeline.*
