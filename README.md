@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](http://arxiv.org/abs/2612.04361v1)**  
-  *Published on Dec 02, 2026 | Authors: Qixin Xiao, Zhengjie Xu, Ye Li et al.*  
+- **[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)**  
+  *Published on Dec 03, 2026 | Authors: Seokju Cho, Chan Hee Song, Abhishek Badki et al.*  
 
-- **[Grounded Policy Learning for Computer Use Agents](http://arxiv.org/abs/2612.04357v1)**  
-  *Published on Dec 02, 2026 | Authors: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek et al.*  
+- **[Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)**  
+  *Published on Dec 03, 2026 | Authors: Benjamin Heinzerling, Kentaro Inui*  
 
-- **[FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks](http://arxiv.org/abs/2612.04353v1)**  
-  *Published on Dec 02, 2026 | Authors: Hongbo Chen, Zihao Ren*  
+- **[Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)**  
+  *Published on Dec 03, 2026 | Authors: Tong Chen, Teng Xiao, Mohan Cao et al.*  
 
-- **[Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts](http://arxiv.org/abs/2612.04348v1)**  
-  *Published on Dec 02, 2026 | Authors: Adolfo Gonzalez, Victor Parada*  
+- **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)**  
+  *Published on Dec 03, 2026 | Authors: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.*  
 
-- **[SpatialDarwin: Harness Evolution for Spatial Reasoning](http://arxiv.org/abs/2612.04338v1)**  
-  *Published on Dec 02, 2026 | Authors: Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani*
+- **[Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)**  
+  *Published on Dec 03, 2026 | Authors: Jerry Xiong, Ying Shen, Ismini Lourentzou*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (1780 likes)  
-- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (1434 likes)  
-- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (3943 likes)  
-- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (1090 likes)  
-- **[Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security)** (Dataset) (2388 likes)
+- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2082 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (1872 likes)  
+- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (1644 likes)  
+- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (4062 likes)  
+- **[prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)** (Model) (1182 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-03 09:43:33 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-04 07:03:07 UTC via automated CI/CD pipeline.*
