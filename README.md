@@ -118,11 +118,11 @@ Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.C
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (5047 likes)  
-- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2334 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (1744 likes)  
-- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (1900 likes)  
-- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (3981 likes)
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (5219 likes)  
+- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2376 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (1830 likes)  
+- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (1944 likes)  
+- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (4009 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-05 19:46:20 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-06 01:24:44 UTC via automated CI/CD pipeline.*
