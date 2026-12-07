@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Agentic Geometric Perception](http://arxiv.org/abs/2612.06322v1)**  
-  *Published on Dec 03, 2026 | Authors: Seokju Cho, Chan Hee Song, Abhishek Badki et al.*  
+- **[Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)**  
+  *Published on Dec 04, 2026 | Authors: George Stoica, Yashas Samaga, Ali Farhadi et al.*  
 
-- **[Linear? Representation? Hypothesis?](http://arxiv.org/abs/2612.06321v1)**  
-  *Published on Dec 03, 2026 | Authors: Benjamin Heinzerling, Kentaro Inui*  
+- **[AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1)**  
+  *Published on Dec 04, 2026 | Authors: Jaden Park, Yiqun Mei, Yong Jae Lee et al.*  
 
-- **[Learning to Learn Experiential Knowledge](http://arxiv.org/abs/2612.06319v1)**  
-  *Published on Dec 03, 2026 | Authors: Tong Chen, Teng Xiao, Mohan Cao et al.*  
+- **[Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1)**  
+  *Published on Dec 04, 2026 | Authors: Junyu Ren, Lek-Heng Lim*  
 
-- **[LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration](http://arxiv.org/abs/2612.06318v1)**  
-  *Published on Dec 03, 2026 | Authors: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al.*  
+- **[PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](http://arxiv.org/abs/2612.07943v1)**  
+  *Published on Dec 04, 2026 | Authors: Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al.*  
 
-- **[Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours](http://arxiv.org/abs/2612.06312v1)**  
-  *Published on Dec 03, 2026 | Authors: Jerry Xiong, Ying Shen, Ismini Lourentzou*
+- **[Denoising Predictive Coding: End-to-End Generative World Models](http://arxiv.org/abs/2612.07941v1)**  
+  *Published on Dec 04, 2026 | Authors: Dongwon Kim, Yeho Gwon, Gawon Seo et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (5861 likes)  
-- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2490 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (2136 likes)  
-- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (2493 likes)  
-- **[thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)** (Model) (4026 likes)
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (6102 likes)  
+- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2587 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (2253 likes)  
+- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (2606 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (1243 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-07 01:40:44 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-07 10:52:47 UTC via automated CI/CD pipeline.*
