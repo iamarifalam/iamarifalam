@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Predicting Final Model Behavior with Function Coordinates is Feasible](http://arxiv.org/abs/2612.07984v1)**  
-  *Published on Dec 04, 2026 | Authors: George Stoica, Yashas Samaga, Ali Farhadi et al.*  
+- **[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)**  
+  *Published on Dec 07, 2026 | Authors: Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al.*  
 
-- **[AOPSI: Assisted On-Policy Self-Improvement for World Action Models](http://arxiv.org/abs/2612.07980v1)**  
-  *Published on Dec 04, 2026 | Authors: Jaden Park, Yiqun Mei, Yong Jae Lee et al.*  
+- **[PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](http://arxiv.org/abs/2612.11717v1)**  
+  *Published on Dec 07, 2026 | Authors: Yujie Guo, Lingteng Qiu, Yihui Yang et al.*  
 
-- **[Manifold-Weighted Neural Networks](http://arxiv.org/abs/2612.07950v1)**  
-  *Published on Dec 04, 2026 | Authors: Junyu Ren, Lek-Heng Lim*  
+- **[Action Decision Models for Computer Use](http://arxiv.org/abs/2612.11711v1)**  
+  *Published on Dec 07, 2026 | Authors: Zixian Ma, Piotr Teterwak, David An et al.*  
 
-- **[PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](http://arxiv.org/abs/2612.07943v1)**  
-  *Published on Dec 04, 2026 | Authors: Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al.*  
+- **[How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](http://arxiv.org/abs/2612.11710v1)**  
+  *Published on Dec 07, 2026 | Authors: Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.*  
 
-- **[Denoising Predictive Coding: End-to-End Generative World Models](http://arxiv.org/abs/2612.07941v1)**  
-  *Published on Dec 04, 2026 | Authors: Dongwon Kim, Yeho Gwon, Gawon Seo et al.*
+- **[Data-Aware Inductive Miner (Extended Version)](http://arxiv.org/abs/2612.11704v1)**  
+  *Published on Dec 07, 2026 | Authors: Margarida Ferreira, Inês Lynce, Ruben Martins et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (6474 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (2465 likes)  
-- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2664 likes)  
-- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (2723 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (1438 likes)
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (6689 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (2558 likes)  
+- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2665 likes)  
+- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (2743 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (1515 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-08 01:06:38 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-08 12:43:37 UTC via automated CI/CD pipeline.*
