@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders](http://arxiv.org/abs/2612.11716v1)**  
-  *Published on Dec 07, 2026 | Authors: Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al.*  
+- **[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](http://arxiv.org/abs/2612.13684v1)**  
+  *Published on Dec 08, 2026 | Authors: Jiaqi Li, Yutong Bian, Yanglin Zhang et al.*  
 
-- **[PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction](http://arxiv.org/abs/2612.11717v1)**  
-  *Published on Dec 07, 2026 | Authors: Yujie Guo, Lingteng Qiu, Yihui Yang et al.*  
+- **[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](http://arxiv.org/abs/2612.13678v1)**  
+  *Published on Dec 08, 2026 | Authors: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.*  
 
-- **[Action Decision Models for Computer Use](http://arxiv.org/abs/2612.11711v1)**  
-  *Published on Dec 07, 2026 | Authors: Zixian Ma, Piotr Teterwak, David An et al.*  
+- **[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](http://arxiv.org/abs/2612.13675v1)**  
+  *Published on Dec 08, 2026 | Authors: Yaoyin Zhang, Chongjun Tu, Zhibo Wang et al.*  
 
-- **[How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies](http://arxiv.org/abs/2612.11710v1)**  
-  *Published on Dec 07, 2026 | Authors: Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.*  
+- **[Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1)**  
+  *Published on Dec 08, 2026 | Authors: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis*  
 
-- **[Data-Aware Inductive Miner (Extended Version)](http://arxiv.org/abs/2612.11704v1)**  
-  *Published on Dec 07, 2026 | Authors: Margarida Ferreira, Inês Lynce, Ruben Martins et al.*
+- **[Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1)**  
+  *Published on Dec 08, 2026 | Authors: Mina Mikhael*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (6987 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (2704 likes)  
-- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2729 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (1682 likes)  
-- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (1047 likes)
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (7298 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (2853 likes)  
+- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2809 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (1918 likes)  
+- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (1169 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-09 00:30:14 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-09 14:06:32 UTC via automated CI/CD pipeline.*
