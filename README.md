@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent](http://arxiv.org/abs/2612.13684v1)**  
-  *Published on Dec 08, 2026 | Authors: Jiaqi Li, Yutong Bian, Yanglin Zhang et al.*  
+- **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1)**  
+  *Published on Dec 09, 2026 | Authors: Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al.*  
 
-- **[Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](http://arxiv.org/abs/2612.13678v1)**  
-  *Published on Dec 08, 2026 | Authors: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al.*  
+- **[On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)**  
+  *Published on Dec 09, 2026 | Authors: Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al.*  
 
-- **[OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](http://arxiv.org/abs/2612.13675v1)**  
-  *Published on Dec 08, 2026 | Authors: Yaoyin Zhang, Chongjun Tu, Zhibo Wang et al.*  
+- **[AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1)**  
+  *Published on Dec 09, 2026 | Authors: Congrong Xu, Siyuan Bian, Jun Gao*  
 
-- **[Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue](http://arxiv.org/abs/2612.13673v1)**  
-  *Published on Dec 08, 2026 | Authors: Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis*  
+- **[CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](http://arxiv.org/abs/2612.15475v1)**  
+  *Published on Dec 09, 2026 | Authors: Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov et al.*  
 
-- **[Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?](http://arxiv.org/abs/2612.13667v1)**  
-  *Published on Dec 08, 2026 | Authors: Mina Mikhael*
+- **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](http://arxiv.org/abs/2612.15470v1)**  
+  *Published on Dec 09, 2026 | Authors: Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (7298 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (2853 likes)  
-- **[Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo)** (Model) (2809 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (1918 likes)  
-- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (1169 likes)
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (7606 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3062 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (2134 likes)  
+- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (1330 likes)  
+- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (3005 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-09 14:06:32 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-10 06:02:07 UTC via automated CI/CD pipeline.*
