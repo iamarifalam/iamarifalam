@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](http://arxiv.org/abs/2612.15491v1)**  
-  *Published on Dec 09, 2026 | Authors: Yunjae Won, Hyeonbin Hwang, Minjoon Seo et al.*  
+- **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)**  
+  *Published on Dec 10, 2026 | Authors: Kartik Narayan, Tian Cao, Zhen Yang et al.*  
 
-- **[On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1)**  
-  *Published on Dec 09, 2026 | Authors: Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al.*  
+- **[SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)**  
+  *Published on Dec 10, 2026 | Authors: Md Haider Zama, David Romero, Salman Khan et al.*  
 
-- **[AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim](http://arxiv.org/abs/2612.15487v1)**  
-  *Published on Dec 09, 2026 | Authors: Congrong Xu, Siyuan Bian, Jun Gao*  
+- **[Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)**  
+  *Published on Dec 10, 2026 | Authors: Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al.*  
 
-- **[CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies](http://arxiv.org/abs/2612.15475v1)**  
-  *Published on Dec 09, 2026 | Authors: Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov et al.*  
+- **[Agentic Video Motion Editing with Point Tracks](http://arxiv.org/abs/2612.17336v1)**  
+  *Published on Dec 10, 2026 | Authors: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al.*  
 
-- **[Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use](http://arxiv.org/abs/2612.15470v1)**  
-  *Published on Dec 09, 2026 | Authors: Xvyuan Liu, Honglin Zhang, Zhiheng Zheng et al.*
+- **[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](http://arxiv.org/abs/2612.17333v1)**  
+  *Published on Dec 10, 2026 | Authors: Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (7999 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3224 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (2501 likes)  
-- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (1430 likes)  
-- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (3083 likes)
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (8400 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3365 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (2901 likes)  
+- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (1662 likes)  
+- **[baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG)** (Model) (3131 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-11 00:58:53 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-11 17:30:39 UTC via automated CI/CD pipeline.*
