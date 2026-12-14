@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1)**  
-  *Published on Dec 10, 2026 | Authors: Kartik Narayan, Tian Cao, Zhen Yang et al.*  
+- **[SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](http://arxiv.org/abs/2612.19037v1)**  
+  *Published on Dec 11, 2026 | Authors: Qinpei Luo, Ruichun Ma, Xinyu Zhang et al.*  
 
-- **[SoPhy: Physically Plausible Video Generation via Self-Distillation](http://arxiv.org/abs/2612.17344v1)**  
-  *Published on Dec 10, 2026 | Authors: Md Haider Zama, David Romero, Salman Khan et al.*  
+- **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](http://arxiv.org/abs/2612.19034v1)**  
+  *Published on Dec 11, 2026 | Authors: Sara Pieri, Paul Pacaud, Josef Sivic et al.*  
 
-- **[Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](http://arxiv.org/abs/2612.17340v1)**  
-  *Published on Dec 10, 2026 | Authors: Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al.*  
+- **[Beyond Compliance: Norm Internalisation in Multi-Agent Systems](http://arxiv.org/abs/2612.19031v1)**  
+  *Published on Dec 11, 2026 | Authors: Yining Yuan, Weiru Liu, Nirav Ajmeri*  
 
-- **[Agentic Video Motion Editing with Point Tracks](http://arxiv.org/abs/2612.17336v1)**  
-  *Published on Dec 10, 2026 | Authors: Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al.*  
+- **[EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1)**  
+  *Published on Dec 11, 2026 | Authors: Syamantak Kumar, Brian Jiang, Noah Golowich et al.*  
 
-- **[Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](http://arxiv.org/abs/2612.17333v1)**  
-  *Published on Dec 10, 2026 | Authors: Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al.*
+- **[Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](http://arxiv.org/abs/2612.19029v1)**  
+  *Published on Dec 11, 2026 | Authors: Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (9122 likes)  
-- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2007 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3673 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (3378 likes)  
-- **[ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)** (Model) (958 likes)
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (9367 likes)  
+- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2110 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3782 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (3498 likes)  
+- **[ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)** (Model) (1021 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-13 15:23:09 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-14 06:00:14 UTC via automated CI/CD pipeline.*
