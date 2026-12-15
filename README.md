@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images](http://arxiv.org/abs/2612.19037v1)**  
-  *Published on Dec 11, 2026 | Authors: Qinpei Luo, Ruichun Ma, Xinyu Zhang et al.*  
+- **[Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](http://arxiv.org/abs/2612.20965v1)**  
+  *Published on Dec 13, 2026 | Authors: Kovan Mzwri, Márta Turcsányi-Szabo, Zsuzsa Pluhár*  
 
-- **[PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](http://arxiv.org/abs/2612.19034v1)**  
-  *Published on Dec 11, 2026 | Authors: Sara Pieri, Paul Pacaud, Josef Sivic et al.*  
+- **[Dust: Small Open Models That Write 3D Assets as Code](http://arxiv.org/abs/2612.20963v1)**  
+  *Published on Dec 13, 2026 | Authors: Thibault Neveu, Andrea Loy, Lucy Paureau et al.*  
 
-- **[Beyond Compliance: Norm Internalisation in Multi-Agent Systems](http://arxiv.org/abs/2612.19031v1)**  
-  *Published on Dec 11, 2026 | Authors: Yining Yuan, Weiru Liu, Nirav Ajmeri*  
+- **[QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model](http://arxiv.org/abs/2612.20962v1)**  
+  *Published on Dec 13, 2026 | Authors: Van Le*  
 
-- **[EigenMark : Robust and Undetectable Image Watermarking](http://arxiv.org/abs/2612.19030v1)**  
-  *Published on Dec 11, 2026 | Authors: Syamantak Kumar, Brian Jiang, Noah Golowich et al.*  
+- **[Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection](http://arxiv.org/abs/2612.20960v1)**  
+  *Published on Dec 13, 2026 | Authors: Çağlayan Can Çakırgöz, Sefa Burak Okcu, Cevahir Çığla*  
 
-- **[Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs](http://arxiv.org/abs/2612.19029v1)**  
-  *Published on Dec 11, 2026 | Authors: Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou et al.*
+- **[AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](http://arxiv.org/abs/2612.20951v1)**  
+  *Published on Dec 13, 2026 | Authors: Zixuan Liu, Mingkai Jia, Ziyue Zhu et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (9367 likes)  
-- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2110 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3782 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (3498 likes)  
-- **[ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)** (Model) (1021 likes)
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (2199 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (9668 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (3655 likes)  
+- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2187 likes)  
+- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3897 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-14 06:00:14 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-15 04:22:14 UTC via automated CI/CD pipeline.*
