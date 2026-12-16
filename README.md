@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](http://arxiv.org/abs/2612.20965v1)**  
-  *Published on Dec 13, 2026 | Authors: Kovan Mzwri, Márta Turcsányi-Szabo, Zsuzsa Pluhár*  
+- **[SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](http://arxiv.org/abs/2612.22962v1)**  
+  *Published on Dec 14, 2026 | Authors: Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.*  
 
-- **[Dust: Small Open Models That Write 3D Assets as Code](http://arxiv.org/abs/2612.20963v1)**  
-  *Published on Dec 13, 2026 | Authors: Thibault Neveu, Andrea Loy, Lucy Paureau et al.*  
+- **[Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis](http://arxiv.org/abs/2612.22960v1)**  
+  *Published on Dec 14, 2026 | Authors: Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam*  
 
-- **[QVăn-30B: A Unified Bidirectional Vietnamese Speech, Historical Woodblock Vision, and Chu Nôm Cultural Heritage Model](http://arxiv.org/abs/2612.20962v1)**  
-  *Published on Dec 13, 2026 | Authors: Van Le*  
+- **[AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots](http://arxiv.org/abs/2612.22959v1)**  
+  *Published on Dec 14, 2026 | Authors: Wenrui Bao, Anh Dao, Chetan Choudhary et al.*  
 
-- **[Milliseconds Matter: Pushing YOLO to the Limit for Real-time Object Detection](http://arxiv.org/abs/2612.20960v1)**  
-  *Published on Dec 13, 2026 | Authors: Çağlayan Can Çakırgöz, Sefa Burak Okcu, Cevahir Çığla*  
+- **[Provenance Tracing for World Models: Was This Agent Trained in My World Model?](http://arxiv.org/abs/2612.22953v1)**  
+  *Published on Dec 14, 2026 | Authors: Bihe Zhao, Xun Wang, Franziska Boenisch et al.*  
 
-- **[AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control](http://arxiv.org/abs/2612.20951v1)**  
-  *Published on Dec 13, 2026 | Authors: Zixuan Liu, Mingkai Jia, Ziyue Zhu et al.*
+- **[Silent Completion: What Language Models Do with Unstated Physical Premises](http://arxiv.org/abs/2612.22952v1)**  
+  *Published on Dec 14, 2026 | Authors: Arkan Kautsar, Shibo Jin*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (2199 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (9668 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (3655 likes)  
-- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2187 likes)  
-- **[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)** (Model) (3897 likes)
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (2862 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (9940 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (3838 likes)  
+- **[ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev)** (Model) (1215 likes)  
+- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2278 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-15 04:22:14 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-16 01:50:01 UTC via automated CI/CD pipeline.*
