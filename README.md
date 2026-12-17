@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Learning Robust Allocations from Incomplete Payoff Matrices](http://arxiv.org/abs/2612.25824v1)**  
-  *Published on Dec 16, 2026 | Authors: Li Chen, Zhongyuan Lyu*  
+- **[Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis](http://arxiv.org/abs/2612.27231v1)**  
+  *Published on Dec 16, 2026 | Authors: Shilong Zhang, Shoufa Chen, Yatai Ji et al.*  
 
-- **[On Tradies and Durries: Modelling Semantic Shift in New Zealand English Hypocoristics](http://arxiv.org/abs/2612.25822v1)**  
-  *Published on Dec 16, 2026 | Authors: Sidney Wong*  
+- **[Sampling a Language Model by Perturbing Its Weights](http://arxiv.org/abs/2612.27227v1)**  
+  *Published on Dec 16, 2026 | Authors: Akshat Gupta, Alexander Lu, Janice May Lin et al.*  
 
-- **[People selectively humanize AI speakers during speech comprehension](http://arxiv.org/abs/2612.25820v1)**  
-  *Published on Dec 16, 2026 | Authors: Xiaohui Rao, Hanlin Wu, Max S. Dunn et al.*  
+- **[MOSAIC: Benchmarking Late-Bound Robotic Manipulation](http://arxiv.org/abs/2612.27226v1)**  
+  *Published on Dec 16, 2026 | Authors: Tingyi Yang, Yinghua Zhou, Hao Gu et al.*  
 
-- **[Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models](http://arxiv.org/abs/2612.25816v1)**  
-  *Published on Dec 16, 2026 | Authors: Yuxiang Wang, Kunyu Feng, Haoning Xu et al.*  
+- **[DeFormer: Latent-Based Music Source Separation Beyond Four Stems](http://arxiv.org/abs/2612.27220v1)**  
+  *Published on Dec 16, 2026 | Authors: Or Tal, Yossi Adi*  
 
-- **[CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers](http://arxiv.org/abs/2612.25814v1)**  
-  *Published on Dec 16, 2026 | Authors: Kerry Yi*
+- **[Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](http://arxiv.org/abs/2612.27215v1)**  
+  *Published on Dec 16, 2026 | Authors: Chao Liu, Ying Shen, Shaowei Liu et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (3293 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (10184 likes)  
-- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (4049 likes)  
-- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2370 likes)  
-- **[ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)** (Model) (988 likes)
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (3403 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (10269 likes)  
+- **[AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)** (Model) (4105 likes)  
+- **[ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)** (Model) (1025 likes)  
+- **[ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)** (Model) (2399 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-17 02:09:04 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-17 10:43:44 UTC via automated CI/CD pipeline.*
