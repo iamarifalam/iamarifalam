@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[A Graded Delegation Architecture for Agentic Commerce](http://arxiv.org/abs/2612.31368v1)**  
-  *Published on Dec 20, 2026 | Authors: Chi-Jen Wu, Yun-Chien Lin, Ying-Hsin Lu et al.*  
+- **[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1)**  
+  *Published on Dec 21, 2026 | Authors: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan et al.*  
 
-- **[AI-resistance of materials science: the château fort in the AI era](http://arxiv.org/abs/2612.31364v1)**  
-  *Published on Dec 19, 2026 | Authors: Hengwei Luan, Ying Li, Hengtong Bu*  
+- **[StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](http://arxiv.org/abs/2612.35527v1)**  
+  *Published on Dec 21, 2026 | Authors: Bin Xiao, Yuanhao Guo, Li Yuan et al.*  
 
-- **[StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction](http://arxiv.org/abs/2612.31944v1)**  
-  *Published on Dec 19, 2026 | Authors: Mohamad Mohebifar*  
+- **[OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1)**  
+  *Published on Dec 21, 2026 | Authors: Jingbo Zhou, Huan Ma, Xinjiang Lu et al.*  
 
-- **[Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers](http://arxiv.org/abs/2612.31938v1)**  
-  *Published on Dec 19, 2026 | Authors: Pengyao Xu, Guochao Sun, Chong Di et al.*  
+- **[Signals and Limits of Black-Box Text Watermark Detection](http://arxiv.org/abs/2612.35509v1)**  
+  *Published on Dec 21, 2026 | Authors: Haonan Huang*  
 
-- **[Skill2Env: Reinforcing Agents with Collective Skills](http://arxiv.org/abs/2612.31936v1)**  
-  *Published on Dec 19, 2026 | Authors: Binfeng Xu, Jian Hu, Hao Zhang et al.*
+- **[Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1)**  
+  *Published on Dec 21, 2026 | Authors: Homaira Huda Shomee, Dong Cao, Sourav Medya*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2238 likes)  
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4557 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1336 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11127 likes)  
-- **[mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)** (Model) (825 likes)
+- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2286 likes)  
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4607 likes)  
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1386 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11172 likes)  
+- **[mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)** (Model) (835 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-22 02:58:29 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-22 10:57:14 UTC via automated CI/CD pipeline.*
