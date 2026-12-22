@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)**  
-  *Published on Dec 18, 2026 | Authors: Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey*  
+- **[A Graded Delegation Architecture for Agentic Commerce](http://arxiv.org/abs/2612.31368v1)**  
+  *Published on Dec 20, 2026 | Authors: Chi-Jen Wu, Yun-Chien Lin, Ying-Hsin Lu et al.*  
 
-- **[WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1)**  
-  *Published on Dec 18, 2026 | Authors: Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al.*  
+- **[AI-resistance of materials science: the château fort in the AI era](http://arxiv.org/abs/2612.31364v1)**  
+  *Published on Dec 19, 2026 | Authors: Hengwei Luan, Ying Li, Hengtong Bu*  
 
-- **[Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1)**  
-  *Published on Dec 18, 2026 | Authors: Georgy Noarov*  
+- **[StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction](http://arxiv.org/abs/2612.31944v1)**  
+  *Published on Dec 19, 2026 | Authors: Mohamad Mohebifar*  
 
-- **[Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](http://arxiv.org/abs/2612.31348v1)**  
-  *Published on Dec 18, 2026 | Authors: Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli et al.*  
+- **[Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers](http://arxiv.org/abs/2612.31938v1)**  
+  *Published on Dec 19, 2026 | Authors: Pengyao Xu, Guochao Sun, Chong Di et al.*  
 
-- **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](http://arxiv.org/abs/2612.31345v1)**  
-  *Published on Dec 18, 2026 | Authors: Rui Li, Zexin He, Chengkai Jin et al.*
+- **[Skill2Env: Reinforcing Agents with Collective Skills](http://arxiv.org/abs/2612.31936v1)**  
+  *Published on Dec 19, 2026 | Authors: Binfeng Xu, Jian Hu, Hao Zhang et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4499 likes)  
-- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2172 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1277 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11066 likes)  
-- **[mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)** (Model) (789 likes)
+- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2238 likes)  
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4557 likes)  
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1336 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11127 likes)  
+- **[mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)** (Model) (825 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-21 20:42:11 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-22 02:58:29 UTC via automated CI/CD pipeline.*
