@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Atlas: Persistent Spatial Memory for Map-Grounded World Generation](http://arxiv.org/abs/2612.35528v1)**  
-  *Published on Dec 21, 2026 | Authors: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan et al.*  
+- **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)**  
+  *Published on Dec 22, 2026 | Authors: Chongjun Tu, Wei Cheng, Peng Ye et al.*  
 
-- **[StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](http://arxiv.org/abs/2612.35527v1)**  
-  *Published on Dec 21, 2026 | Authors: Bin Xiao, Yuanhao Guo, Li Yuan et al.*  
+- **[Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](http://arxiv.org/abs/2612.37735v1)**  
+  *Published on Dec 22, 2026 | Authors: Adnan Faisal, Shiti Chowdhury, Ajwad Abrar*  
 
-- **[OmegaLoop: Towards Scalable Deep Looping in Language Models](http://arxiv.org/abs/2612.35519v1)**  
-  *Published on Dec 21, 2026 | Authors: Jingbo Zhou, Huan Ma, Xinjiang Lu et al.*  
+- **[FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1)**  
+  *Published on Dec 22, 2026 | Authors: Zhiyang Chen, Fan Long, Zhendong Su*  
 
-- **[Signals and Limits of Black-Box Text Watermark Detection](http://arxiv.org/abs/2612.35509v1)**  
-  *Published on Dec 21, 2026 | Authors: Haonan Huang*  
+- **[Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](http://arxiv.org/abs/2612.37726v1)**  
+  *Published on Dec 22, 2026 | Authors: Mona Schirmer, Edward Eichhorn, Metod Jazbec et al.*  
 
-- **[Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs](http://arxiv.org/abs/2612.35501v1)**  
-  *Published on Dec 21, 2026 | Authors: Homaira Huda Shomee, Dong Cao, Sourav Medya*
+- **[DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](http://arxiv.org/abs/2612.37718v1)**  
+  *Published on Dec 22, 2026 | Authors: Mehrdad Mohammadi, Douglas G. Simpson*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2391 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1495 likes)  
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4701 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11290 likes)  
-- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (840 likes)
+- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2439 likes)  
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1547 likes)  
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4766 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11349 likes)  
+- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (871 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-23 00:06:48 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-23 08:12:40 UTC via automated CI/CD pipeline.*
