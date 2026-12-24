@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](http://arxiv.org/abs/2612.37744v1)**  
-  *Published on Dec 22, 2026 | Authors: Chongjun Tu, Wei Cheng, Peng Ye et al.*  
+- **[Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments](http://arxiv.org/abs/2612.39455v1)**  
+  *Published on Dec 23, 2026 | Authors: Vedran Hrabar*  
 
-- **[Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies](http://arxiv.org/abs/2612.37735v1)**  
-  *Published on Dec 22, 2026 | Authors: Adnan Faisal, Shiti Chowdhury, Ajwad Abrar*  
+- **[FPDou: Mastering DouDizhu with Fictitious Play](http://arxiv.org/abs/2612.39450v1)**  
+  *Published on Dec 23, 2026 | Authors: Hongming Zhang, Fengshuo Bai, Sijia Cui et al.*  
 
-- **[FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](http://arxiv.org/abs/2612.37731v1)**  
-  *Published on Dec 22, 2026 | Authors: Zhiyang Chen, Fan Long, Zhendong Su*  
+- **[BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models](http://arxiv.org/abs/2612.39449v1)**  
+  *Published on Dec 23, 2026 | Authors: Xiyao Wang, Peijiang Yuan, Haoran Wang et al.*  
 
-- **[Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](http://arxiv.org/abs/2612.37726v1)**  
-  *Published on Dec 22, 2026 | Authors: Mona Schirmer, Edward Eichhorn, Metod Jazbec et al.*  
+- **[Where to Place a Rank-One Update in a Frozen Looped Language Model](http://arxiv.org/abs/2612.39444v1)**  
+  *Published on Dec 23, 2026 | Authors: Haoyuan Zhu, Jie Zhang*  
 
-- **[DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin](http://arxiv.org/abs/2612.37718v1)**  
-  *Published on Dec 22, 2026 | Authors: Mehrdad Mohammadi, Douglas G. Simpson*
+- **[Learning Theory of Mini-Batch SGD for Two-Layer Kolmogorov-Arnold Networks](http://arxiv.org/abs/2612.39443v1)**  
+  *Published on Dec 23, 2026 | Authors: Puyu Wang, Junyu Zhou, Philipp Liznerski et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2527 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1636 likes)  
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4841 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11454 likes)  
-- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (914 likes)
+- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2557 likes)  
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1681 likes)  
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4884 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11499 likes)  
+- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (954 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-23 22:29:31 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-24 04:37:27 UTC via automated CI/CD pipeline.*
