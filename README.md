@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments](http://arxiv.org/abs/2612.39455v1)**  
-  *Published on Dec 23, 2026 | Authors: Vedran Hrabar*  
+- **[Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)**  
+  *Published on Dec 23, 2026 | Authors: Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang*  
 
-- **[FPDou: Mastering DouDizhu with Fictitious Play](http://arxiv.org/abs/2612.39450v1)**  
-  *Published on Dec 23, 2026 | Authors: Hongming Zhang, Fengshuo Bai, Sijia Cui et al.*  
+- **[MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)**  
+  *Published on Dec 23, 2026 | Authors: Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.*  
 
-- **[BatonKV: Full-FOV Visual KV Group Selection for Unseen Multi-Turn Queries in Vision-Language Models](http://arxiv.org/abs/2612.39449v1)**  
-  *Published on Dec 23, 2026 | Authors: Xiyao Wang, Peijiang Yuan, Haoran Wang et al.*  
+- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1)**  
+  *Published on Dec 23, 2026 | Authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al.*  
 
-- **[Where to Place a Rank-One Update in a Frozen Looped Language Model](http://arxiv.org/abs/2612.39444v1)**  
-  *Published on Dec 23, 2026 | Authors: Haoyuan Zhu, Jie Zhang*  
+- **[Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](http://arxiv.org/abs/2612.39754v1)**  
+  *Published on Dec 23, 2026 | Authors: Jihyuk Byun, Jungmyung Wi, Geewook Kim*  
 
-- **[Learning Theory of Mini-Batch SGD for Two-Layer Kolmogorov-Arnold Networks](http://arxiv.org/abs/2612.39443v1)**  
-  *Published on Dec 23, 2026 | Authors: Puyu Wang, Junyu Zhou, Philipp Liznerski et al.*
+- **[New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](http://arxiv.org/abs/2612.39749v1)**  
+  *Published on Dec 23, 2026 | Authors: Shang Li, Muheng Li, Mohan Jiang et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2557 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1681 likes)  
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4884 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11499 likes)  
-- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (954 likes)
+- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2612 likes)  
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1727 likes)  
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (4935 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11561 likes)  
+- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (981 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-24 04:37:27 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-24 13:05:53 UTC via automated CI/CD pipeline.*
