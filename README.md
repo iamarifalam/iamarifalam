@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1)**  
-  *Published on Dec 23, 2026 | Authors: Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang*  
+- **[Finite Groups have no Nontrivial Periodic Automorphism Towers](http://arxiv.org/abs/2612.41408v1)**  
+  *Published on Dec 24, 2026 | Authors: Hazel Mak*  
 
-- **[MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](http://arxiv.org/abs/2612.39768v1)**  
-  *Published on Dec 23, 2026 | Authors: Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al.*  
+- **[Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](http://arxiv.org/abs/2612.41406v1)**  
+  *Published on Dec 24, 2026 | Authors: Mehmet Iscan*  
 
-- **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](http://arxiv.org/abs/2612.39766v1)**  
-  *Published on Dec 23, 2026 | Authors: Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al.*  
+- **[Distance based feature selection for microRNA-cancer classification](http://arxiv.org/abs/2612.41404v1)**  
+  *Published on Dec 24, 2026 | Authors: Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn et al.*  
 
-- **[Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](http://arxiv.org/abs/2612.39754v1)**  
-  *Published on Dec 23, 2026 | Authors: Jihyuk Byun, Jungmyung Wi, Geewook Kim*  
+- **[Improved Analysis of Stein Variational Gradient Descent](http://arxiv.org/abs/2612.41400v1)**  
+  *Published on Dec 24, 2026 | Authors: Zijian Liu, Soumyadip Ghosh, Yingdong Lu et al.*  
 
-- **[New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](http://arxiv.org/abs/2612.39749v1)**  
-  *Published on Dec 23, 2026 | Authors: Shang Li, Muheng Li, Mohan Jiang et al.*
+- **[Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses](http://arxiv.org/abs/2612.41397v1)**  
+  *Published on Dec 24, 2026 | Authors: Muchan Deng, Xiaoyu Zhang, Shuai Wang et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2682 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1783 likes)  
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (5001 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11613 likes)  
-- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (1018 likes)
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1817 likes)  
+- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2703 likes)  
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (5029 likes)  
+- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (1039 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (11631 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-24 23:52:10 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-25 04:17:15 UTC via automated CI/CD pipeline.*
