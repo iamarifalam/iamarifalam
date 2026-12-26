@@ -98,18 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-_Failed to fetch arXiv papers today. Checking back soon!_
+- **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)**  
+  *Published on Dec 24, 2026 | Authors: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag*  
+
+- **[WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)**  
+  *Published on Dec 24, 2026 | Authors: Ying Wu, Boxuan Dong, Heshuai Li et al.*  
+
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)**  
+  *Published on Dec 24, 2026 | Authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.*  
+
+- **[Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)**  
+  *Published on Dec 24, 2026 | Authors: Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.*  
+
+- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)**  
+  *Published on Dec 24, 2026 | Authors: Zhexuan Xu, Yuchen Yan, Zuojun Li et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1938 likes)  
-- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2783 likes)  
-- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (864 likes)  
-- **[nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)** (Model) (1095 likes)  
-- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (5114 likes)
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (1968 likes)  
+- **[mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)** (Model) (2799 likes)  
+- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (886 likes)  
+- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (541 likes)  
+- **[deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)** (Model) (5136 likes)
 
 ---
 
@@ -185,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-26 04:15:35 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-26 12:17:28 UTC via automated CI/CD pipeline.*
