@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[WorldShop: Training-Free Scene Editing for Interactive World Models](http://arxiv.org/abs/2612.41455v1)**  
-  *Published on Dec 24, 2026 | Authors: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag*  
+- **[Shape-Morphing Mechanisms with Freeform Plates](http://arxiv.org/abs/2612.42515v1)**  
+  *Published on Dec 26, 2026 | Authors: Siqi Li, Haoyu Tang, Kan Chen et al.*  
 
-- **[WAM Beats VLA on Most Tasks in a Controlled Comparison](http://arxiv.org/abs/2612.41454v1)**  
-  *Published on Dec 24, 2026 | Authors: Ying Wu, Boxuan Dong, Heshuai Li et al.*  
+- **[LLMs and Formal Grammar](http://arxiv.org/abs/2612.42512v1)**  
+  *Published on Dec 26, 2026 | Authors: Daisuke Bekki*  
 
-- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](http://arxiv.org/abs/2612.41450v1)**  
-  *Published on Dec 24, 2026 | Authors: Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al.*  
+- **[RoboTisan: Robotic English-Wheel Forming with Vision-Language Planning and Online Adaptation](http://arxiv.org/abs/2612.42508v1)**  
+  *Published on Dec 26, 2026 | Authors: Xiangyu Shi, Putong Kang, Danish Tiro Galebotswe et al.*  
 
-- **[Strongly Language-Centric Causal World Models](http://arxiv.org/abs/2612.41447v1)**  
-  *Published on Dec 24, 2026 | Authors: Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al.*  
+- **[Dynamic Perception Model (DPM): A Hybrid Physics and Deep Learning Approach for Interpretable Car-Following Modeling](http://arxiv.org/abs/2612.42503v1)**  
+  *Published on Dec 26, 2026 | Authors: Yan Chen, Yunmei Liu*  
 
-- **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)**  
-  *Published on Dec 24, 2026 | Authors: Zhexuan Xu, Yuchen Yan, Zuojun Li et al.*
+- **[Limits of peer review: Persistent misalignment with later scientific attention and methodological gaps](http://arxiv.org/abs/2612.42500v1)**  
+  *Published on Dec 26, 2026 | Authors: Jiacheng Yao, Xiaoqian Zhang, Jinquan Zheng et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1171 likes)  
-- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (699 likes)  
-- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (1032 likes)  
-- **[OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)** (Space) (1432 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (2269 likes)
+- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1229 likes)  
+- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (1174 likes)  
+- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (729 likes)  
+- **[OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)** (Space) (1482 likes)  
+- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (2300 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-28 20:32:50 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-29 04:05:58 UTC via automated CI/CD pipeline.*
