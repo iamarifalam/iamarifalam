@@ -118,11 +118,11 @@ Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.C
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (1455 likes)  
-- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1275 likes)  
-- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (747 likes)  
-- **[OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)** (Space) (1540 likes)  
-- **[meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)** (Model) (2347 likes)
+- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (1837 likes)  
+- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1307 likes)  
+- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (763 likes)  
+- **[OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)** (Space) (1579 likes)  
+- **[FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)** (Model) (997 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-29 14:25:30 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-29 21:59:07 UTC via automated CI/CD pipeline.*
