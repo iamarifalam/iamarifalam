@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Reelvolve: Recursively Self-Evolving Code-Video Agents](http://arxiv.org/abs/2612.45391v1)**  
-  *Published on Dec 28, 2026 | Authors: Merrick Lei, Yujia Zhang, Longbin Ji et al.*  
+- **[Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates](http://arxiv.org/abs/2612.45945v1)**  
+  *Published on Dec 29, 2026 | Authors: Guilherme Dallmann Lima, Ulisses Brisolara Corrêa, Larissa Astrogildo de Freitas et al.*  
 
-- **[Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation](http://arxiv.org/abs/2612.45387v1)**  
-  *Published on Dec 28, 2026 | Authors: Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al.*  
+- **[Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting](http://arxiv.org/abs/2612.45944v1)**  
+  *Published on Dec 29, 2026 | Authors: Shuang Chen, Juncai He, Xue-Cheng Tai*  
 
-- **[LexA: Scaling Language Model Adaptation Beyond GPU Memory](http://arxiv.org/abs/2612.45385v1)**  
-  *Published on Dec 28, 2026 | Authors: Woomin Song, JB Kim, Daewon Choi et al.*  
+- **[MemGist: Towards Autonomous Hybrid Memory for Large Language Models](http://arxiv.org/abs/2612.45943v1)**  
+  *Published on Dec 29, 2026 | Authors: Kaining Liu, Wuqiang Zheng, Xiang Yu et al.*  
 
-- **[Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models](http://arxiv.org/abs/2612.45380v1)**  
-  *Published on Dec 28, 2026 | Authors: Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy et al.*  
+- **[Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors](http://arxiv.org/abs/2612.45942v1)**  
+  *Published on Dec 29, 2026 | Authors: Lijia Lv, Mengyang Chen, Yuanshu Zhao et al.*  
 
-- **[RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](http://arxiv.org/abs/2612.45376v1)**  
-  *Published on Dec 28, 2026 | Authors: Ely Sheikh*
+- **[Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](http://arxiv.org/abs/2612.45939v1)**  
+  *Published on Dec 29, 2026 | Authors: Xiaoyang Chen, Zefeng He, Xinyu Zhang et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (1837 likes)  
-- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1307 likes)  
-- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (763 likes)  
-- **[OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)** (Space) (1579 likes)  
-- **[FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)** (Model) (997 likes)
+- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (2011 likes)  
+- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1345 likes)  
+- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (785 likes)  
+- **[OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)** (Space) (1593 likes)  
+- **[FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)** (Model) (1022 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-29 21:59:07 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-30 02:31:49 UTC via automated CI/CD pipeline.*
