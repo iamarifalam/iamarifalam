@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates](http://arxiv.org/abs/2612.45945v1)**  
-  *Published on Dec 29, 2026 | Authors: Guilherme Dallmann Lima, Ulisses Brisolara Corrêa, Larissa Astrogildo de Freitas et al.*  
+- **[Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)**  
+  *Published on Dec 29, 2026 | Authors: Yuxuan Wu, Gus Xia*  
 
-- **[Unifying and Explaining Modern Neural Networks via Neural Flows and Operator Splitting](http://arxiv.org/abs/2612.45944v1)**  
-  *Published on Dec 29, 2026 | Authors: Shuang Chen, Juncai He, Xue-Cheng Tai*  
+- **[Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1)**  
+  *Published on Dec 29, 2026 | Authors: Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al.*  
 
-- **[MemGist: Towards Autonomous Hybrid Memory for Large Language Models](http://arxiv.org/abs/2612.45943v1)**  
-  *Published on Dec 29, 2026 | Authors: Kaining Liu, Wuqiang Zheng, Xiang Yu et al.*  
+- **[Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](http://arxiv.org/abs/2612.47173v1)**  
+  *Published on Dec 29, 2026 | Authors: Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong*  
 
-- **[Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors](http://arxiv.org/abs/2612.45942v1)**  
-  *Published on Dec 29, 2026 | Authors: Lijia Lv, Mengyang Chen, Yuanshu Zhao et al.*  
+- **[Selection Regret: Validating Automatic Evaluators for Robot Policies](http://arxiv.org/abs/2612.47170v1)**  
+  *Published on Dec 29, 2026 | Authors: Dongda Li, Senem Velipasalar*  
 
-- **[Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?](http://arxiv.org/abs/2612.45939v1)**  
-  *Published on Dec 29, 2026 | Authors: Xiaoyang Chen, Zefeng He, Xinyu Zhang et al.*
+- **[Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](http://arxiv.org/abs/2612.47169v1)**  
+  *Published on Dec 29, 2026 | Authors: Egor Surkov, Andrey Savochkin, Grigorii Gulii et al.*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (2011 likes)  
-- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1345 likes)  
-- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (785 likes)  
-- **[OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)** (Space) (1593 likes)  
-- **[FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)** (Model) (1022 likes)
+- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (2423 likes)  
+- **[zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)** (Model) (1377 likes)  
+- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (796 likes)  
+- **[FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)** (Model) (1060 likes)  
+- **[nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets)** (Dataset) (3285 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-30 02:31:49 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-30 11:29:23 UTC via automated CI/CD pipeline.*
