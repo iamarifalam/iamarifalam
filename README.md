@@ -98,31 +98,31 @@
 ## 📰 Recent Research Publications (Auto-updating)
 Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.CL, cs.LG):
 
-- **[Bridging Perceptual and Analytic Dynamics via Function Alignment](http://arxiv.org/abs/2612.47187v1)**  
-  *Published on Dec 29, 2026 | Authors: Yuxuan Wu, Gus Xia*  
+- **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](http://arxiv.org/abs/2612.49157v1)**  
+  *Published on Dec 30, 2026 | Authors: Xuchuan Chen, Zekun Qi, Yintianrun Zhang et al.*  
 
-- **[Toner: Improving Muon and AdamW with Input Geometry](http://arxiv.org/abs/2612.47176v1)**  
-  *Published on Dec 29, 2026 | Authors: Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al.*  
+- **[In-context calibration enables universal motor decoding across individuals, tasks and species](http://arxiv.org/abs/2612.49156v1)**  
+  *Published on Dec 30, 2026 | Authors: Mu Nan, Changmin Chen, Chenghan Xie et al.*  
 
-- **[Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](http://arxiv.org/abs/2612.47173v1)**  
-  *Published on Dec 29, 2026 | Authors: Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong*  
+- **[Threat Protection Configuration for AI-Assisted Programming](http://arxiv.org/abs/2612.49152v1)**  
+  *Published on Dec 30, 2026 | Authors: Chao Zhang, Abe Davis*  
 
-- **[Selection Regret: Validating Automatic Evaluators for Robot Policies](http://arxiv.org/abs/2612.47170v1)**  
-  *Published on Dec 29, 2026 | Authors: Dongda Li, Senem Velipasalar*  
+- **[Weight-Space 3D Object Localization on Real-World NeRFs](http://arxiv.org/abs/2612.49149v1)**  
+  *Published on Dec 30, 2026 | Authors: Azeez Abdikarim, Simon Matern, Olaf Hellwich*  
 
-- **[Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods](http://arxiv.org/abs/2612.47169v1)**  
-  *Published on Dec 29, 2026 | Authors: Egor Surkov, Andrey Savochkin, Grigorii Gulii et al.*
+- **[Steering and certified editing with nearest prototypes](http://arxiv.org/abs/2612.49148v1)**  
+  *Published on Dec 30, 2026 | Authors: Akshay Balsubramani*
 
 ---
 
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (3084 likes)  
-- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (837 likes)  
-- **[FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)** (Model) (1168 likes)  
-- **[nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets)** (Dataset) (3318 likes)  
-- **[openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5)** (Model) (731 likes)
+- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (3359 likes)  
+- **[aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K)** (Dataset) (852 likes)  
+- **[openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5)** (Model) (847 likes)  
+- **[FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2)** (Model) (1202 likes)  
+- **[nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets)** (Dataset) (3346 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2026-12-31 00:49:45 UTC via automated CI/CD pipeline.*
+*Last updated: 2026-12-31 08:53:09 UTC via automated CI/CD pipeline.*
