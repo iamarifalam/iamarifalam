@@ -118,11 +118,11 @@ Below are the latest research papers fetched dynamically from arXiv (cs.AI, cs.C
 ## 🔥 Trending Machine Learning Repositories (Auto-updating)
 Below are the top trending models and datasets fetched dynamically from Hugging Face:
 
-- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (4381 likes)  
-- **[openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5)** (Model) (1129 likes)  
-- **[nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets)** (Dataset) (3456 likes)  
-- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (12927 likes)  
-- **[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)** (Model) (778 likes)
+- **[TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)** (Model) (4499 likes)  
+- **[openbmb/MiniCPM-o-5_5](https://huggingface.co/openbmb/MiniCPM-o-5_5)** (Model) (1151 likes)  
+- **[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)** (Model) (12857 likes)  
+- **[nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets)** (Dataset) (3400 likes)  
+- **[sand-ai/MAGI-2](https://huggingface.co/sand-ai/MAGI-2)** (Model) (769 likes)
 
 ---
 
@@ -198,4 +198,4 @@ Below are the top trending models and datasets fetched dynamically from Hugging 
 - **Play again**: [Click here to restart the game](README.md#readme-agentic-routing-challenge) or [go to my live visual portfolio](https://iamarifalam.github.io/) to drag and link customized agent pipelines!
 
 ---
-*Last updated: 2027-01-02 11:02:11 UTC via automated CI/CD pipeline.*
+*Last updated: 2027-01-02 17:49:08 UTC via automated CI/CD pipeline.*
